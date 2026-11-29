@@ -18,10 +18,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T11:35:00Z",
-                "open_issues": 166,
+                "open_issues": 169,
                 "owner": "firecracker-microvm",
                 "repo": "firecracker",
-                "stars": 38256,
+                "stars": 38271,
                 "topics": [
                   "containers",
                   "minimalist",
@@ -52,7 +52,7 @@
                 "open_issues": 51,
                 "owner": "valeriansaliou",
                 "repo": "sonic",
-                "stars": 21397,
+                "stars": 21398,
                 "topics": [
                   "backend",
                   "database",
@@ -84,7 +84,7 @@
                 "open_issues": 2016,
                 "owner": "tikv",
                 "repo": "tikv",
-                "stars": 16972,
+                "stars": 16973,
                 "topics": [
                   "cncf",
                   "consensus",
@@ -116,7 +116,7 @@
                 "open_issues": 216,
                 "owner": "bottlerocket-os",
                 "repo": "bottlerocket",
-                "stars": 9705,
+                "stars": 9707,
                 "topics": [
                   "containers",
                   "linux",
@@ -138,8 +138,8 @@
                 "id": 302827809,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T14:19:24Z",
-                "open_issues": 501,
+                "last_commit": "2026-11-29T14:27:13Z",
+                "open_issues": 497,
                 "owner": "databendlabs",
                 "repo": "databend",
                 "stars": 9508,
@@ -175,10 +175,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T23:59:54Z",
-                "open_issues": 1224,
+                "open_issues": 1229,
                 "owner": "kata-containers",
                 "repo": "kata-containers",
-                "stars": 9235,
+                "stars": 9237,
                 "topics": [
                   "containers",
                   "cri",
@@ -209,11 +209,11 @@
                 "id": 352051262,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T00:59:25Z",
-                "open_issues": 183,
+                "last_commit": "2026-11-29T04:48:43Z",
+                "open_issues": 182,
                 "owner": "youki-dev",
                 "repo": "youki",
-                "stars": 7719,
+                "stars": 7722,
                 "topics": [
                   "containers",
                   "docker",
@@ -337,7 +337,7 @@
                 "open_issues": 29,
                 "owner": "libkrun",
                 "repo": "krunvm",
-                "stars": 1789,
+                "stars": 1790,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:37:07.185Z"
@@ -733,8 +733,8 @@
                 "id": 459025965,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T13:53:39Z",
-                "open_issues": 123,
+                "last_commit": "2026-11-29T14:18:44Z",
+                "open_issues": 104,
                 "owner": "apache",
                 "repo": "opendal",
                 "stars": 5510,
@@ -766,7 +766,7 @@
                 "open_issues": 111,
                 "owner": "kube-rs",
                 "repo": "kube",
-                "stars": 3874,
+                "stars": 3875,
                 "topics": [
                   "client",
                   "kubernetes",
@@ -792,7 +792,7 @@
                 "open_issues": 124,
                 "owner": "libkrun",
                 "repo": "libkrun",
-                "stars": 2968,
+                "stars": 2971,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:37:07.185Z"
@@ -809,7 +809,7 @@
                 "id": 221058575,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T03:53:07Z",
+                "last_commit": "2026-11-29T03:10:35Z",
                 "open_issues": 283,
                 "owner": "open-telemetry",
                 "repo": "opentelemetry-rust",
@@ -873,7 +873,7 @@
                 "open_issues": 71,
                 "owner": "containerd",
                 "repo": "runwasi",
-                "stars": 1352,
+                "stars": 1351,
                 "topics": [
                   "containerd",
                   "kubernetes",
@@ -939,7 +939,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:26:09.179Z",
+    "last_updated": "2026-11-29T14:28:14.750Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Cloud Native Rust frameworks, libraries and software",
